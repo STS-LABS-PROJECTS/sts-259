@@ -1,0 +1,62 @@
+{
+ "am-ring.json": {
+  "samples": 96000,
+  "rms": 0.08220653157,
+  "peak": 0.2269923225
+ },
+ "bend-wheel.json": {
+  "samples": 124800,
+  "rms": 0.1294206291,
+  "peak": 0.2580353076
+ },
+ "env-cables.json": {
+  "samples": 144000,
+  "rms": 0.02668696798,
+  "peak": 0.2721515644
+ },
+ "fm-audio.json": {
+  "samples": 144000,
+  "rms": 0.1290167257,
+  "peak": 0.2497072319
+ },
+ "hq-2x-high.json": {
+  "samples": 76800,
+  "rms": 0.07699019032,
+  "peak": 0.2983140517
+ },
+ "init-sine.json": {
+  "samples": 115200,
+  "rms": 0.1278964385,
+  "peak": 0.2343793707
+ },
+ "mono-legato-glide.json": {
+  "samples": 134400,
+  "rms": 0.1365929903,
+  "peak": 0.2604906922
+ },
+ "order-saw-m.json": {
+  "samples": 134400,
+  "rms": 0.1184874962,
+  "peak": 0.300013838
+ },
+ "phase-lock.json": {
+  "samples": 134400,
+  "rms": 0.1293353705,
+  "peak": 0.2145276515
+ },
+ "poly-steal.json": {
+  "samples": 153600,
+  "rms": 0.2254530028,
+  "peak": 0.8490193132
+ },
+ "timbre-fold.json": {
+  "samples": 172800,
+  "rms": 0.1310543665,
+  "peak": 0.355256579
+ },
+ "timbre-mod-low.json": {
+  "samples": 153600,
+  "rms": 0.1477301022,
+  "peak": 0.3370076659
+ }
+}

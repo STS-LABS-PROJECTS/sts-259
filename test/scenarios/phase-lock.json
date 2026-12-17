@@ -1,0 +1,23 @@
+{
+ "fs": 48000,
+ "seconds": 1.4,
+ "settings": {
+  "p_kbd": 0,
+  "p_freq": 50.533,
+  "m_range": 1,
+  "m_freq": 37.5,
+  "plock": 80,
+  "timbre": 30
+ },
+ "events": [
+  {
+   "t": 0.05,
+   "on": 57,
+   "vel": 100
+  },
+  {
+   "t": 1.25,
+   "off": 57
+  }
+ ]
+}

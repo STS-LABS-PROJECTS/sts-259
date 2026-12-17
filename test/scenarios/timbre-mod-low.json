@@ -1,0 +1,23 @@
+{
+ "fs": 48000,
+ "seconds": 1.6,
+ "settings": {
+  "m_range": 0,
+  "m_freq": 40,
+  "m_timbre": 1,
+  "m_index": 60,
+  "timbre": 25,
+  "m_wave": 2
+ },
+ "events": [
+  {
+   "t": 0.05,
+   "on": 45,
+   "vel": 100
+  },
+  {
+   "t": 1.45,
+   "off": 45
+  }
+ ]
+}
